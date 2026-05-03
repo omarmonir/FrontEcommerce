@@ -8,5 +8,15 @@ namespace ECommerce.DAL.Entities
 {
     public class Product
     {
+
+
+
+
+        public int ID{ get; set; }
+
+
+
+
+
     }
 }
